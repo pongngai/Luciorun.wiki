@@ -6,7 +6,7 @@ Java Questions
 ******Ans. JRE use for run code but JDK use for create and compiles code.******
 
 3. What are the primitive data types supported by Java? What is “Autoboxing and Unboxing”?
-******Ans. byte short int long float double char boolean / Autoboxing is mean when you compile primitive types it will convert by autoboxing for example, int a = 1 --> Integer a = new Integer(1) . On the other hand, unboxing is contrast with autoboxing for examplt , Interger --> int******
+******Ans. byte short int long float double char boolean / Autoboxing is mean when you compile primitive types it will convert by autoboxing for example, int a = 1 --> Integer a = new Integer(1) . On the other hand, unboxing is contrast with autoboxing for example , Interger --> int******
 
 4. What does the “static” keyword as seen in “public static void main(String[] args)” mean?
 ******Ans. static keyword use for call method.******
