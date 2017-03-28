@@ -34,7 +34,7 @@ Java Questions
 ******Ans. The value to declare by final can't change value but finally is use for exception.******
 
 11. What are Java’s “enum” classes?
-******Ans. Enum class use for collect data.******
+******Ans. Enum class use for collect constant value when declare value in enum class the value will be final.******
 
 12. What are the basic “Interfaces” of the Java Collections Framework (JCF)?
 ******Ans. Basic interfaces contains collection set list and map.******
